@@ -7,3 +7,6 @@
 .mcol h3{border-bottom-color:rgba(200,163,74,.40)}
 
 .btn:not(.btn-line){color:var(--sel_ink)}
+
+img{color:transparent;font-size:0}
+.mi-th,.pdp-media{background-color:rgba(0,0,0,.06)}
